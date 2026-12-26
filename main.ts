@@ -1,12 +1,19 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// EMBERWING — Ride the Last Dragon: an open-world adventure in plain static files (Node 22,
+// standard library only). You are the Rider chosen by Emberwing, the last dragon: cross nine
+// regions and six towns on foot or on dragonback, follow the golden dotted route from contract
+// to contract, gather 60 Sun Shards, rest at four shrines, and wake the Colossus of Dawn — the
+// kneeling stone king in Lake Mirra holding the first sunrise in one raised hand.
+// Controls: WASD/arrows or hold the mouse to move, mouse to aim, click/J/Space for the sword
+// (fire breath while mounted), Shift to sprint, E to ride or land Emberwing, talk and rest,
+// Q to track the next contract, L for the lantern, M/F for the parchment map and journal,
+// T to wait an hour, and the mouse wheel to zoom.
+// Layout: game/index.html loads game/src/main.js; world-data.js holds regions, towns,
+// landmarks, contracts and NPCs, terrain.js seeds biomes/water/roads, render-land.js and
+// render-actors.js draw the world and its actors, hud.js and map-screen.js draw the interface,
+// systems.js runs contracts, beasts, weather and the clock, and audio.js is procedural harp.
+// This entrypoint hands the game in: it copies game/ and screenshots/ from beside this file
+// to /output and writes /output/dossier.json, the summary the judge reads, with the vendored
+// make.fun library. The four screenshots are real renders of the same code and world.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
